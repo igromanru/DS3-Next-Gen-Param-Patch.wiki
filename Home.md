@@ -1,1 +1,2 @@
-Welcome to the Next Gen Param Patch Framework wiki!
+### Next Gen Param Patch aka Param Patcher v2 framework is a part of the [DS3 CE table](https://github.com/igromanru/Dark-Souls-III-Cheat-Engine-Guide#public-tables)
+It provides an easy way to create simple scripts that modifies Dark Souls 3 game parameters.
