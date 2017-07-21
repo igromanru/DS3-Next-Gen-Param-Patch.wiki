@@ -2,6 +2,7 @@
 * [[Home|Home]]
 * [[Classes|Classes]]
   * [[ParamUtils|ParamUtils]]
+    - [[PatchInfo|PatchInfo]]
   * [[BaseParamClass|BaseParamClass]]
     - [[EquipParamWeapon|EquipParamWeapon]]
     - [[EquipParamProtector|EquipParamProtector]]
