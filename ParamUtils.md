@@ -30,3 +30,10 @@ Parameter | Type | Description
 **number** | decimal | Number that should be converted.
 **length** | decimal | Length that the string must have at the end. It adds 0 of the left side.
 *return* | string | Decimal number as Hex string.
+
+Example:  
+```lua
+print(paramUtils:toHex(10, 4)) -- 000A
+
+print(paramUtils:toHex(10)) -- A
+```
