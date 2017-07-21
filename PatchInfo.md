@@ -1,8 +1,8 @@
-## PatchInfo class
+# PatchInfo class
 PatchInfo is an [entity](https://en.wikipedia.org/wiki/Entity) class for holding informations like address, value, valueType and binaryOffset.  
 [[ParamUtils|ParamUtils]] uses the PatchInfo class to decide how to read and write values from an address.
 
-### Constructors
+## Constructors
 **new**(address: *deciaml*, value: *deciaml*, valueType: *deciaml*, binaryOffset: *deciaml*): *PatchInfo*
 
 Parameter | Type | Description
@@ -13,7 +13,7 @@ Parameter | Type | Description
 **binaryOffset**| decimal | Assigns binaryOffset property.
 *return* | PatchInfo | returns new PatchInfo object
 
-### Properties
+## Properties
 Name | Type | Description
 ---- | ---  | -----------
 **address** | decimal | Target address.
@@ -21,7 +21,7 @@ Name | Type | Description
 **valueType**| decimal | Type of the value.
 **binaryOffset**| decimal | If the value type is BINARY, this offsets decides which bit should be written.
 
-### Enums
+## Enums
 #### BINARYOFFSET
 Property | Value
 -------- | -------
@@ -44,7 +44,7 @@ FOUR_BYTE | 3
 EIGHT_BYTE | 4
 FLOAT | 5
 
-### Methods
+## Methods
 **getBinaryOffset**(value: *decimal*): *BINARYOFFSET*
 >Converts binary offset into the proper value from BINARYOFFSET enum.
 
