@@ -1,5 +1,6 @@
 ## PatchInfo class
-PatchInfo is an [entity](https://en.wikipedia.org/wiki/Entity) class for holding informations like address, value, valueType and binaryOffset.
+PatchInfo is an [entity](https://en.wikipedia.org/wiki/Entity) class for holding informations like address, value, valueType and binaryOffset.  
+[[ParamUtils|ParamUtils]] uses the PatchInfo class to decide how to read and write values from an address.
 
 
 ### Properties
